@@ -1,0 +1,28 @@
+# DQVR 3.5 量化策略回测系统依赖
+# ======================================
+#
+# 安装方式：
+#   pip install -r requirements.txt
+#
+# 最低要求：
+#   - Python >= 3.10（支持 dataclasses | union 类型提示）
+#   - NumPy >= 1.26（支持新式类型提示）
+#   - Pandas >= 2.0（支持 pandas 2.x 新特性）
+
+# 核心依赖
+numpy>=1.26
+pandas>=2.0
+
+# 说明
+# -----
+# 本系统仅依赖两个核心科学计算库：
+#   - NumPy：用于数值计算、数组操作、统计分析
+#   - Pandas：用于数据处理、时序分析、DataFrame 操作
+#
+# 其他依赖均为 Python 标准库：
+#   - logging：日志记录
+#   - dataclasses：数据结构定义
+#   - abc：抽象基类定义
+#   - typing：类型提示（PEP 484）
+#   - argparse：命令行参数解析
+#   - sys, os, traceback：系统级工具
